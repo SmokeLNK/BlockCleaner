@@ -1,5 +1,4 @@
 # Block Cleaner
-(Unzip the archive, apk, and exe files in the "dist" folder)
 **Classic block puzzle game** — drag and drop colorful shapes onto an 8×8 board, clear full rows and columns, and beat your high score.
 
 
@@ -69,7 +68,6 @@ Created by **smokelnk.ae**
 # Block Cleaner
 
 **Классическая головоломка с блоками** — перетаскивайте разноцветные фигуры на поле 8×8, собирайте полные ряды и столбцы, ставьте новые рекорды.
-(Разархивируйте архив,  apk и exe в папке "dist")
 ---
 
 ## Особенности
